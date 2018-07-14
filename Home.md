@@ -1,1 +1,11 @@
-on parcourt toutes les entrées du fichier swagger.json et lorsqu'on trouve un type objet avec une entre label et name on zip les clefs pair/value
+**Description**
+
+We iterate through all the swagger.json entries. When we detect an object with both a label and name array entries we zip those arrays and create an enum like object in enum.ts
+
+For the data model , we follow the classical system
+
+**TODO**
+* Create a warning system able to contact a slack channel
+* Warn in case of duplicate 
+* Warn in case of unbalenced enum key/value pair
+
