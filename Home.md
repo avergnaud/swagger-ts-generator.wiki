@@ -8,4 +8,4 @@ For the data model , we follow the classical system
 * Create a warning system able to contact a slack channel
 * Warn in case of duplicate 
 * Warn in case of unbalenced enum key/value pair
-
+* Correctly escape the apostrophe with \' not &#x27;
